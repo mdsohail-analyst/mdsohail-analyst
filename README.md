@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Mohammad Sohail 👋
 
-<!--
-**mdsohail-analyst/mdsohail-analyst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst passionate about transforming data into actionable insights.
 
-Here are some ideas to get you started:
+## Skills
+- Python (Pandas, NumPy, Matplotlib)
+- SQL
+- Excel
+- Power BI
+- Tableau
+- Data Visualization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### 📊 Healthcare Risk Analysis Dashboard (Tableau)
+Analyzed patient health data and built an interactive Tableau dashboard.
+
+🔗 Live Dashboard:
+https://public.tableau.com/app/profile/mohammad.sohail1387/viz/Book1_17728996151140/Dashboard
+
+### 📊 HR Analytics Dashboard (Power BI)
+HR data analysis using Power BI to track employee attrition and workforce insights.
+
+### 📈 Stock Market Analysis (Excel)
+Analyzed stock market trends using Excel dashboards.
+
+### 📊 Sales EDA (Python)
+Performed exploratory data analysis on sales data using Python.
+
+## Connect with me
+LinkedIn: https://www.linkedin.com/in/mohammad-sohail-69745831b
